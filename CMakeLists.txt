@@ -4,4 +4,6 @@ project(lab3template)
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -pedantic")
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(lab3template main.cpp catch.hpp)
+add_executable(lab3template main.cpp catch.hpp
+        MyStack.cpp
+        MyStack.hpp)
