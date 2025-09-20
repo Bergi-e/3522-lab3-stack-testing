@@ -16,6 +16,17 @@ int main() {
                   << "\ntoString: " << s.toString() << "\"\n";
     }
 
+    // Test 2: Check for proper pop,top,empty,full results on an empty stack
+    {
+        MyStack s;
+        std::cout << "\nEmpty stack: \n"
+            << "pop: " << s.pop() << " (Expecting -1)\n"
+            << "top: " << s.top() << " (Expecting -1)\n"
+            << "empty: " << (s.empty() ? "y" : "n") << " (Expecting y)\n"
+            << "full: " << (s.full() ? "y" : "n") << " (Expecting n)";
+
+    }
+
 
     return 0;
 }
