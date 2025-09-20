@@ -1,10 +1,12 @@
 #ifndef MYSTACK_HPP
 #define MYSTACK_HPP
 
-# include <string>
+#include <string>
+#include <iostream>
 
 constexpr int STACK_MAX = 10;
 constexpr int STACK_EMPTY = -1;
+constexpr int STACK_FULL = STACK_MAX - 1;
 
 class MyStack {
 

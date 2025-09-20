@@ -5,6 +5,8 @@
 #include "myStack.hpp"
 
 int main() {
-    std::cout << "Hello, World!" << std::endl;
+    MyStack stack;
+    std::cout << stack.toString() << '\n';
+
     return 0;
 }
