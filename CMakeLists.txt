@@ -6,4 +6,5 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(lab3template main.cpp catch.hpp
         MyStack.cpp
-        MyStack.hpp)
+        MyStack.hpp
+        unit_tests.cpp)
