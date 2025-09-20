@@ -2,20 +2,20 @@
 //Student# : A01434566
 
 #include <iostream>
+#include "catch.hpp"
 #include "myStack.hpp"
 
+
+
 int main() {
-    MyStack stack;
-    std::cout << stack.toString() << '\n';
+    // Test 1: Ensure pushing displays the new top and toString correctly
+    {
+        MyStack s;
+        s.push(5);
+        std::cout << "After push Top=" << s.top()
+                  << "\ntoString: " << s.toString() << "\"\n";
+    }
 
-    stack.push(10);
-    stack.push(20);
-
-    std::cout << stack.toString() << '\n';
-    std::cout << "top: " << stack.top() << '\n';
-
-    stack.pop();
-    std::cout << stack.toString() << '\n';
 
     return 0;
 }
