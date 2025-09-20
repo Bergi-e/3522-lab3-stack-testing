@@ -7,7 +7,6 @@ constexpr int STACK_MAX = 10;
 
 class MyStack {
 
-private:
     int data[STACK_MAX];
     int topIndex;
 
