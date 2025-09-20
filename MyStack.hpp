@@ -3,7 +3,28 @@
 
 #include <iostream>
 
+constexpr int STACK_MAX = 10;
+
 class MyStack {
+
+private:
+    int data[STACK_MAX];
+    int topIndex;
+
+public:
+    MyStack();
+
+    int pop();
+
+    void push(int);
+
+    int top() const;
+
+    bool empty() const;
+
+    bool full() const;
+
+    std::string toString() const;
 
 };
 
