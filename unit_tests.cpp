@@ -7,4 +7,7 @@ TEST_CASE("A new stack is empty", "testTag1") {
 
     REQUIRE(tester.empty() == true);
     REQUIRE(tester.full() == false);
+    REQUIRE(tester.top() == STACK_EMPTY);
+    REQUIRE(tester.toString() == "Stack is empty");
 }
+
